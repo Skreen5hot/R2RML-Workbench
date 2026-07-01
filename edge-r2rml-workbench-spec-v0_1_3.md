@@ -1,4 +1,4 @@
-# Edge R2RML Grounding Workbench — Product/Behavioral Specification · v0.1.3
+# R2RML Workbench — Product/Behavioral Specification · v0.1.3
 
 **The first usable slice.** A secure, edge-canonical tool that turns a relational schema into R2RML a semantic engineer can read, run, and critique — winning trust through strict structural honesty.
 
